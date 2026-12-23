@@ -7,8 +7,7 @@
 import { createMsSinceEpoch, type Minutes, type MsSinceEpoch } from "@/shared/domain";
 
 export type TimeDraft =
-  | { kind: "relative"; offset: Minutes }
-  | { kind: "absolute"; atMs: MsSinceEpoch };
+  { kind: "relative"; offset: Minutes } | { kind: "absolute"; atMs: MsSinceEpoch };
 
 /** Resolves a time draft to an instant, given the clock at commit. */
 export function resolveTimeDraft(draft: TimeDraft, now: MsSinceEpoch): MsSinceEpoch {
