@@ -75,6 +75,6 @@
     "cross-spawn": "^7.1.2",
     "semver": "^7.8.6",
     "glob": "^14.0.9",
-    "minimatch": "^11.0.22"
+    "minimatch": "^11.0.31"
   }
 }
